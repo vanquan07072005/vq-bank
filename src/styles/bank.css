@@ -1,0 +1,154 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+/* LAYOUT */
+
+.bank-layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:220px;
+    background:#1e3c72;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin:15px 0;
+}
+
+/* MAIN */
+
+.bank-main{
+    flex:1;
+    padding:40px;
+    background:#f4f7fb;
+}
+
+/* HEADER */
+
+.bank-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:15px 25px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CARD */
+
+.bank-card{
+    width:350px;
+    height:200px;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    border-radius:15px;
+    color:white;
+    padding:20px;
+    margin-bottom:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* TRANSFER */
+
+.transfer-box{
+    background:white;
+    padding:20px;
+    width:320px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+
+.transfer-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+.transfer-box button{
+    width:100%;
+    padding:10px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* CHART */
+
+.chart-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+
+.contact-footer{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:25px;
+    border-radius:10px;
+}
+
+/* OTP */
+
+.otp-page{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+.otp-box{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    width:350px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+.otp-box input{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+.otp-box button{
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}

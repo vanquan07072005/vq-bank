@@ -1,0 +1,59 @@
+.bank-card{
+
+    width:350px;
+    height:200px;
+
+    background:linear-gradient(135deg,#1e3a8a,#2563eb);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    color:white;
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+
+    transform-style:preserve-3d;
+
+    transition:0.5s;
+
+    position:relative;
+
+}
+
+.bank-card:hover{
+
+    transform:rotateY(20deg) rotateX(5deg);
+
+}
+
+.chip{
+
+    width:50px;
+    height:40px;
+    background:gold;
+
+    border-radius:8px;
+
+    margin-bottom:30px;
+
+}
+
+.number{
+
+    font-size:22px;
+    letter-spacing:3px;
+
+}
+
+.visa{
+
+    position:absolute;
+
+    right:20px;
+    bottom:20px;
+
+    font-size:26px;
+    font-weight:bold;
+
+}

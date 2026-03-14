@@ -1,0 +1,41 @@
+.sidebar{
+
+    width:240px;
+
+    height:100vh;
+
+    background:#1b3b8b;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:20px;
+
+    position:fixed;
+
+}
+
+.sidebar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-top:25px;
+
+    font-size:18px;
+
+}
+
+.logo{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin-bottom:40px;
+
+}
